@@ -1,0 +1,9 @@
+{
+    "build":{
+    "builder": "NIXPACKS"
+    },
+    "depoly": {
+     "startcommand": "python bot.py",
+     "restartPolicyType": "ON_FAILURE"
+    }
+}
